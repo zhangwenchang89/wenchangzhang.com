@@ -1,6 +1,6 @@
 # wenchangzhang.com
 
-The source for <https://www.wenchangzhang.com>. Three pages, built from Markdown
+The source for <https://www.wenchangzhang.com>. Four pages, built from Markdown
 with `pandoc`, served by GitHub Pages.
 
 ## Editing
@@ -14,7 +14,7 @@ Content lives in `src/`. Nothing else normally needs touching.
 | `src/other.md` | `/other.html` — education, awards, seminars, service |
 
 ```sh
-make          # rebuild the three pages + sitemap.xml
+make          # rebuild the four pages + sitemap.xml
 make serve    # build, then preview at http://localhost:8000
 make check    # report the HTTP status of every outbound link (slow)
 make clean    # delete generated HTML
