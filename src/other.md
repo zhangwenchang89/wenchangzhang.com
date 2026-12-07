@@ -37,7 +37,7 @@ big_headings: true
 
 ### Service
 
--   *Management Science* Meritorious Service Award, 2024, 2025
+-   *Management Science* Meritorious Service Award, 2024, 2025, 2026
 -   *M&SOM* Meritorious Service Award, 2024, 2025
 -   *Management Science* Distinguished Service Award, 2023
 
