@@ -109,7 +109,7 @@ Student co-authors are highlighted with \*.
 
     *Management Science*, 66(12), 2020.
 
-    -   1st Place, 2017 IBM Service Science Best Student Paper Award; Finalist, 2018 POMS College of Supply Chain Management Best Student Paper Competition.
+    -   1st Place, 2017 INFORMS Service Science Section Best Student Paper Award; Finalist, 2018 POMS College of Supply Chain Management Best Student Paper Competition.
     -   Selected for presentation at Wharton Empirical OM Workshop 2017, [Marketplace Innovation Workshop 2017](http://marketplaceinnovation.net/2017/accepted.html).
     -   Media: [How retailers can make more money in online auctions](https://phys.org/news/2020-01-retailers-money-online-auctions.html), Phys.Org.
 :::

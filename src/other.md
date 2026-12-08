@@ -27,7 +27,7 @@ big_headings: true
 -   Kelley School of Business Research Award, 2024
 -   Ann G. Wylie Dissertation Fellowship, 2018
 -   POMS College of Supply Chain Management Best Student Paper Competition (Finalist), 2018
--   IBM Service Science Best Student Paper Award (1st Place), 2017
+-   INFORMS Service Science Section Best Student Paper Award (1st Place), 2017
 
 ### Teaching
 
