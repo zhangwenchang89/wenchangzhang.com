@@ -79,7 +79,7 @@ Student co-authors are highlighted with \*.
 
     Forthcoming, *Manufacturing & Service Operations Management*.
 
-    -   3rd Place, 2024 POMS-China Best Student Paper Award (for [Yu Guo](https://joeyyuguo.github.io/)).
+    -   3rd Place, Best Paper Award, 2024 POMS International Conference in China.
 
 -   **Reducing Traffic Incidents in Meal Deliveries: Penalize the Platform or its Independent Drivers?** with [Christopher S. Tang](https://www.anderson.ucla.edu/faculty-and-research/decisions-operations-and-technology-management/faculty/tang), [Liu Ming](https://myweb.cuhk.edu.cn/mingliu/Home/Index), and [Yue Cheng](https://en.em-lyon.com.cn/faculty/view/128). \[[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4231746)\]
 
