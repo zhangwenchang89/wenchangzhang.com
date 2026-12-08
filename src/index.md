@@ -83,7 +83,7 @@ Student co-authors are highlighted with \*.
 
 -   **Reducing Traffic Incidents in Meal Deliveries: Penalize the Platform or its Independent Drivers?** with [Christopher S. Tang](https://www.anderson.ucla.edu/faculty-and-research/decisions-operations-and-technology-management/faculty/tang), [Liu Ming](https://myweb.cuhk.edu.cn/mingliu/Home/Index), and [Yue Cheng](https://en.em-lyon.com.cn/faculty/view/128). \[[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4231746)\]
 
-    Forthcoming, *Manufacturing & Service Operations Management*.
+    *Manufacturing & Service Operations Management*, 28(6), 2026.
 
     -   Media coverage: [How to Reduce Food-Delivery Collisions](https://anderson-review.ucla.edu/how-to-reduce-food-delivery-collisions/), UCLA Anderson Review; M&SOM [spotlight feature](https://www.linkedin.com/pulse/reducing-traffic-incidents-meal-deliveries-f3xlc/).
 
